@@ -234,7 +234,7 @@ namespace Landis.Library.Succession.DemographicSeeding
                     // Read the file and display it line by line.  
                     string line;
                     bool startTable = false;
-                    bool exceedMaxDist = false;
+                    //bool exceedMaxDist = false;
                     System.IO.StreamReader textFile = new System.IO.StreamReader(file);
                     while ((line = textFile.ReadLine()) != null)
                     {
@@ -247,7 +247,7 @@ namespace Landis.Library.Succession.DemographicSeeding
                             sppKernel.Add(round_dist, prob);
                             if (dist > max_dist)
                             {
-                                exceedMaxDist = true;
+                                //exceedMaxDist = true;
                                 break;
                             }
                         }

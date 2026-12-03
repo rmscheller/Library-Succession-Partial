@@ -65,7 +65,7 @@ namespace Landis.Library.Succession.DensitySeeding
         public double[][] max_seed_biomass;
 
         public double[][] survival_probability;
-        private Dictionary<double, double>[] dispersal_probability;
+        //private Dictionary<double, double>[] dispersal_probability;
 
         public Dispersal_Model dispersal_model;
         public Seed_Model seed_model;
